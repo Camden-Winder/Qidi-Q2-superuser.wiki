@@ -21,50 +21,32 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 ## All Pages
 
 ### Getting Started
-
-| Page | What it covers |
-|---|---|
-| [Getting Started](Getting-Started.md) | Unboxing, slicer setup, finding your IP, first steps |
-| [SSH Guide](SSH-Guide.md) | How to SSH into your printer (Windows, Mac, Linux) |
+- [Getting Started](Getting-Started.md)
+- [SSH Guide](SSH-Guide.md)
 
 ### Qidi Q2
-
-| Page | What it covers |
-|---|---|
-| [Q2 Install Guide](Q2-Install-Guide.md) | Running the AIO installer on the Qidi Q2 |
-| [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen.md) | Day-to-day usage of BunnyBox + HelixScreen |
-| [Q2 FAQ](Q2-FAQ.md) | Common Q2 questions |
+- [Q2 Install Guide](Q2-Install-Guide.md)
+- [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen.md)
+- [Q2 FAQ](Q2-FAQ.md)
 
 ### Qidi Max 4
-
-| Page | What it covers |
-|---|---|
-| [Max 4 Install Guide](Max4-Install-Guide.md) | Running the AIO installer on the Qidi Max 4 |
-| [Max 4 System Optimizations](Max4-System-Optimizations.md) | DNS fix, APT sources, service hardening, static GIFs |
-| [Max 4 FAQ](Max4-FAQ.md) | Common Max 4 questions |
+- [Max 4 Install Guide](Max4-Install-Guide.md)
+- [Max 4 System Optimizations](Max4-System-Optimizations.md)
+- [Max 4 FAQ](Max4-FAQ.md)
 
 ### Tuning & Configuration
-
-| Page | What it covers |
-|---|---|
-| [Calibrations](Calibrations.md) | Fan timing calibration script |
-| [Filament Config](Filament-Config.md) | Reordering filament entries on your printer |
-| [Printables](Printables.md) | Recommended prints for the Q2 |
+- [Calibrations](Calibrations.md)
+- [Filament Config](Filament-Config.md)
+- [Printables](Printables.md)
 
 ### Plugins & Add-ons
-
-| Page | What it covers |
-|---|---|
-| [Spoolman](Plugins-Spoolman.md) | Filament tracking with Spoolman |
-| [Mobile Access](Plugins-Mobile-Access.md) | OctoApp for iOS and Android |
-| [Remote Access](Plugins-Remote-Access.md) | Remote access options |
+- [Spoolman](Plugins-Spoolman.md)
+- [Mobile Access](Plugins-Mobile-Access.md)
+- [Remote Access](Plugins-Remote-Access.md)
 
 ### Reference
-
-| Page | What it covers |
-|---|---|
-| [Troubleshooting](Troubleshooting.md) | Symptom-by-symptom fixes |
-| [References](References.md) | External repos and community resources |
+- [Troubleshooting](Troubleshooting.md)
+- [References](References.md)
 
 ---
 

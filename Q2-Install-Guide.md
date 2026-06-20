@@ -146,10 +146,8 @@ After reverting, Klipper will restart. Check the touchscreen to confirm it comes
 
 After installing BunnyBox (option 1), drying macros are available from the HelixScreen terminal or Fluidd console. Spools rotate automatically throughout each cycle.
 
-| Macro | Temp | Time |
-|---|---|---|
-| `DRY_PLA` | 45 °C | 4 h |
-| `DRY_PETG` | 65 °C | 4 h |
-| `DRY_ABS` | 65 °C | 4 h |
-| `DRY_TPU` | 55 °C | 4 h |
-| `DRY_PA` | 70 °C | 8 h |
+- `DRY_PLA` — 45 °C, 4 h
+- `DRY_PETG` — 65 °C, 4 h
+- `DRY_ABS` — 65 °C, 4 h
+- `DRY_TPU` — 55 °C, 4 h
+- `DRY_PA` — 70 °C, 8 h

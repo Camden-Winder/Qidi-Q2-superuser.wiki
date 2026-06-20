@@ -4,12 +4,10 @@
 
 ## Fan Assignments
 
-| `M106 P<n>` | Fan | Notes |
-|---|---|---|
-| `P0` | Part cooling fan | Main layer cooling |
-| `P2` | Aux / side cooling | Secondary cooling |
-| `P3` | Chamber exhaust | Runs post-print cooldown via `MAX4_END_FAN_COOLDOWN` |
-| `P4` | Polar cooler | High-power auxiliary cooling |
+- `P0` — Part cooling fan (main layer cooling)
+- `P2` — Aux / side cooling (secondary cooling)
+- `P3` — Chamber exhaust (runs post-print cooldown via `MAX4_END_FAN_COOLDOWN`)
+- `P4` — Polar cooler (high-power auxiliary cooling)
 
 **Direct G-code commands:**
 

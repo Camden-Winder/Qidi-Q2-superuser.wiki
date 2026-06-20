@@ -6,10 +6,8 @@ SSH lets you run commands on your printer from your computer, over your local ne
 
 ## Credentials
 
-| Printer | User | Default password |
-|---|---|---|
-| Qidi Q2 | `mks` | `makerbase` |
-| Qidi Max 4 | `qidi` | `qiditech` |
+- **Qidi Q2** — user: `mks`, password: `makerbase`
+- **Qidi Max 4** — user: `qidi`, password: `qiditech`
 
 ---
 
