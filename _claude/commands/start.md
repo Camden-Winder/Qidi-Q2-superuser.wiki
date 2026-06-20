@@ -22,3 +22,7 @@ Before touching any file, reply with:
 - WIKI_VERSION bump is required but not listed in the brief tasks
 
 ## 4. DO NOT PROCEED without user confirmation of scope from step 2.
+
+## 5. DO NOT CREATE A SESSION BRIEF WITHOUT EXPLICIT USER PERMISSION
+Do not write or modify a session brief file unless the user has explicitly said yes in this session.
+Asking "should I write the brief?" and proceeding on any non-explicit or ambiguous response is not permitted.

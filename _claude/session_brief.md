@@ -1,3 +1,7 @@
+**⚠ PERMISSION REQUIRED — Claude must not create or populate a session brief unless the user has explicitly granted permission in this session. Asking "should I write the brief?" and proceeding on any non-explicit or ambiguous response is not permitted. The user must clearly say yes before any brief file is written.**
+
+---
+
 # Wiki Session Brief Template
 
 Use this file as the starting point for each wiki session brief. Fill in the Goal, Background, Tasks, Pages to Change, and Version sections before handing off.

@@ -1,11 +1,12 @@
 # Lessons Learned — Qidi Q2 Superuser Wiki
 
-## [W001] GitHub Wiki sidebar is flat — subfolders are invisible
+## [W001] GitHub Wiki indexes subdirectory `.md` files — use `_Sidebar.md` to control navigation
 - **Category:** gotcha
 - **Context:** wiki repo structure
-> GitHub Wiki only renders root-level `.md` files in the sidebar navigation.
-> Files inside any subfolder (including `_claude/`) never appear in the wiki UI.
-> This is intentional for `_claude/` — use it to keep session tooling out of end-user view.
+> GitHub Wiki **does** index `.md` files in subdirectories (including `_claude/`) into the
+> auto-generated sidebar. Files in `_claude/` will appear in navigation unless suppressed.
+> Create a `_Sidebar.md` at the repo root to take explicit control of sidebar contents and order.
+> Any page not listed in `_Sidebar.md` is hidden from the sidebar but still accessible by URL.
 
 ## [W002] `_claude/` is obscurity, not security
 - **Category:** gotcha
@@ -28,3 +29,11 @@
 > Bump the minor on every session that touches wiki files.
 > Bump the major only for a structural overhaul.
 > Always update this at the end of the session — never mid-session.
+
+## [W005] Do not create a session brief without explicit user permission
+- **Category:** process
+- **Context:** session management
+> Claude must not create or populate a session brief file unless the user has explicitly
+> said yes in this session. Asking "should I write the brief?" and proceeding on any
+> non-explicit or ambiguous response is not permitted.
+> The user must clearly say yes before any brief file is written.

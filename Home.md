@@ -1,4 +1,4 @@
-<!-- WIKI_VERSION: Wiki-RC1.04 -->
+<!-- WIKI_VERSION: Wiki-RC1.05 -->
 
 # Qidi Q2 Superuser — Wiki
 
@@ -22,29 +22,29 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 
 ### Getting Started
 - [Getting Started](Getting-Started)
-- [SSH Guide](SSH-Guide)
 
 ### Qidi Q2
 - [Q2 Install Guide](Q2-Install-Guide)
 - [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen)
 - [Q2 FAQ](Q2-FAQ)
+- [SSH Guide](SSH-Guide)
+- [Filament Config](Filament-Config)
 
 ### Qidi Max 4
 - [Max 4 Install Guide](Max4-Install-Guide)
 - [Max 4 System Optimizations](Max4-System-Optimizations)
 - [Max 4 FAQ](Max4-FAQ)
-
-### Tuning & Configuration
-- [Calibrations](Calibrations)
-- [Filament Config](Filament-Config)
-- [Printables](Printables)
+- [SSH Guide](SSH-Guide)
 
 ### Plugins & Add-ons
+- [Plugins](Plugins)
 - [Spoolman](Plugins-Spoolman)
 - [Mobile Access](Plugins-Mobile-Access)
 - [Remote Access](Plugins-Remote-Access)
 
 ### Reference
+- [Printables](Printables)
+- [Calibrations](Calibrations)
 - [Troubleshooting](Troubleshooting)
 - [References](References)
 

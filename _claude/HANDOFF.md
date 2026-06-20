@@ -4,6 +4,19 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.05 — Sidebar control, Plugins nav page, Claude-doc hardening
+
+- Created `_Sidebar.md` — explicit sidebar with controlled nav order; suppresses `_claude/` files from the auto-generated sidebar
+- Created `Plugins.md` — nav-only consolidated plugins page; existing `Plugins-*.md` files unchanged
+- Updated `Home.md` All Pages section — matches new sidebar groupings and order; SSH Guide listed under both Q2 and Max 4; Plugins.md added as top-level entry; Filament Config moved into Q2 section
+- Corrected W001 in `_claude/LESSONS.md` — GitHub Wiki does index subdirectory `.md` files into sidebar; `_Sidebar.md` is required to suppress them
+- Added W005 to `_claude/LESSONS.md` — no session brief without explicit user permission
+- Added brief-permission gate (step 5) to `_claude/commands/start.md`
+- Added permission warning block to `_claude/session_brief.md`
+- WIKI_VERSION bumped to Wiki-RC1.05
+
+---
+
 ## Wiki-RC1.04 — Fan calibration script rewrite + Calibrations.md update
 
 - Replaced `assets/fan_test.py` with full rewrite (`fan_test2.py`): interactive IP prompt, two-phase measurement (speed-up lag + kickstart sweep), Orca Slicer output
