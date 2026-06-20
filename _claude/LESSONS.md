@@ -14,12 +14,12 @@
 > (`git clone https://github.com/Camden-Winder/Qidi-Q2-superuser.wiki.git`) can read it.
 > Do not store secrets, tokens, or private information here.
 
-## [W003] Wiki page URLs drop `.md` — both forms work in source
-- **Category:** pattern
+## [W003] Wiki links must omit `.md` — `.md` links go to raw file view
+- **Category:** gotcha
 - **Context:** internal linking
 > GitHub Wiki URLs omit the `.md` extension (e.g. `/wiki/SSH-Guide`).
-> In wiki source, both `[text](SSH-Guide)` and `[text](SSH-Guide.md)` resolve correctly.
-> Prefer `PageName.md` in source for clarity and editor compatibility.
+> Using `[text](SSH-Guide.md)` navigates to the raw file view, not the rendered wiki page.
+> Always use `[text](SSH-Guide)` — no extension — for all internal wiki links.
 
 ## [W004] `WIKI_VERSION` lives as an HTML comment on line 1 of `Home.md`
 - **Category:** pattern

@@ -4,6 +4,15 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.03 — Fix wiki links + revert mistaken table removals
+
+- Fixed `Home.md` — stripped `.md` extension from all internal links (`.md` links navigate to raw file view, not rendered wiki pages)
+- Reverted `SSH-Guide.md`, `Q2-Install-Guide.md`, `Max4-FAQ.md` — data tables incorrectly removed in RC1.02; only `Home.md` navigation was in scope
+- Corrected `_claude/LESSONS.md` W003 — `.md` links do NOT resolve to rendered pages; omit extension always
+- WIKI_VERSION bumped to Wiki-RC1.03
+
+---
+
 ## Wiki-RC1.02 — Add `_claude/` folder + restructure Home.md All Pages table
 
 - Branch: n/a — wiki repo pushes directly to `master`

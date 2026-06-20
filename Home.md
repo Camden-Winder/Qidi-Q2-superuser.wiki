@@ -1,4 +1,4 @@
-<!-- WIKI_VERSION: Wiki-RC1.02 -->
+<!-- WIKI_VERSION: Wiki-RC1.03 -->
 
 # Qidi Q2 Superuser — Wiki
 
@@ -8,45 +8,45 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 
 ## Where do I start?
 
-**I just unboxed my printer** → [Getting Started](Getting-Started.md)
+**I just unboxed my printer** → [Getting Started](Getting-Started)
 
-**I'm ready to install on a Q2** → [Q2 Install Guide](Q2-Install-Guide.md)
+**I'm ready to install on a Q2** → [Q2 Install Guide](Q2-Install-Guide)
 
-**I'm ready to install on a Max 4** → [Max4 Install Guide](Max4-Install-Guide.md)
+**I'm ready to install on a Max 4** → [Max4 Install Guide](Max4-Install-Guide)
 
-**I need help with something specific** → [Troubleshooting](Troubleshooting.md)
+**I need help with something specific** → [Troubleshooting](Troubleshooting)
 
 ---
 
 ## All Pages
 
 ### Getting Started
-- [Getting Started](Getting-Started.md)
-- [SSH Guide](SSH-Guide.md)
+- [Getting Started](Getting-Started)
+- [SSH Guide](SSH-Guide)
 
 ### Qidi Q2
-- [Q2 Install Guide](Q2-Install-Guide.md)
-- [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen.md)
-- [Q2 FAQ](Q2-FAQ.md)
+- [Q2 Install Guide](Q2-Install-Guide)
+- [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen)
+- [Q2 FAQ](Q2-FAQ)
 
 ### Qidi Max 4
-- [Max 4 Install Guide](Max4-Install-Guide.md)
-- [Max 4 System Optimizations](Max4-System-Optimizations.md)
-- [Max 4 FAQ](Max4-FAQ.md)
+- [Max 4 Install Guide](Max4-Install-Guide)
+- [Max 4 System Optimizations](Max4-System-Optimizations)
+- [Max 4 FAQ](Max4-FAQ)
 
 ### Tuning & Configuration
-- [Calibrations](Calibrations.md)
-- [Filament Config](Filament-Config.md)
-- [Printables](Printables.md)
+- [Calibrations](Calibrations)
+- [Filament Config](Filament-Config)
+- [Printables](Printables)
 
 ### Plugins & Add-ons
-- [Spoolman](Plugins-Spoolman.md)
-- [Mobile Access](Plugins-Mobile-Access.md)
-- [Remote Access](Plugins-Remote-Access.md)
+- [Spoolman](Plugins-Spoolman)
+- [Mobile Access](Plugins-Mobile-Access)
+- [Remote Access](Plugins-Remote-Access)
 
 ### Reference
-- [Troubleshooting](Troubleshooting.md)
-- [References](References.md)
+- [Troubleshooting](Troubleshooting)
+- [References](References)
 
 ---
 
