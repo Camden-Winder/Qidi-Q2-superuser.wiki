@@ -4,6 +4,14 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.04 — Fan calibration script rewrite + Calibrations.md update
+
+- Replaced `assets/fan_test.py` with full rewrite (`fan_test2.py`): interactive IP prompt, two-phase measurement (speed-up lag + kickstart sweep), Orca Slicer output
+- Rewrote Fan Timing Calibration section in `Calibrations.md`: removed manual IP-edit step, corrected wrong `printer.cfg` instruction, added Requirements block, updated steps to match new two-phase flow
+- WIKI_VERSION bumped to Wiki-RC1.04
+
+---
+
 ## Wiki-RC1.03 — Fix wiki links + revert mistaken table removals
 
 - Fixed `Home.md` — stripped `.md` extension from all internal links (`.md` links navigate to raw file view, not rendered wiki pages)
