@@ -1,0 +1,37 @@
+# Wiki Handoff Log
+
+Newest entries at top. Each entry covers one session's changes to the wiki repo.
+
+---
+
+## Wiki-RC1.02 — Add `_claude/` folder + restructure Home.md All Pages table
+
+- Branch: n/a — wiki repo pushes directly to `master`
+- Created `_claude/session_brief.md` — wiki-adapted session brief template
+- Created `_claude/HANDOFF.md` — this file; seeded with RC1.01 and RC1.0 history
+- Created `_claude/LESSONS.md` — four seed entries W001–W004
+- Created `_claude/commands/start.md` — wiki-scoped `/start` slash command
+- Updated `Home.md` — flat All Pages table replaced with 6 grouped sections; WIKI_VERSION bumped to Wiki-RC1.02
+
+---
+
+## Wiki-RC1.01 — Move wiki to GitHub Wiki tab
+
+- Branch: `claude/wiki-rc1-push`
+- Wiki content pushed to `Qidi-Q2-superuser.wiki.git` (GitHub Wiki tab)
+- `wiki/` folder removed from main repo
+- README links updated to point to `github.com/.../wiki/` URLs
+- WIKI_VERSION bumped to Wiki-RC1.01 in Home.md
+
+---
+
+## Wiki-RC1.0 — Wiki creation & repo restructure
+
+- Branch: `claude/kind-albattani-0lgk38`
+- Wiki created — 17 pages under `wiki/` plus `wiki/assets/` (docker-compose-spoolman.yml, docker-compose-octoapp.yml, fan_test.py)
+- README rewritten — clean landing page, Thanks.md content absorbed, links point to wiki
+- `All_in_One_Installer/` renamed to `docs/` — stale git clone Usage section updated to curl one-liners, CLAUDE.md stub deleted, Instructions.md links updated to wiki
+- `Configurations/` dissolved — `Basic Changes/` deleted, `filament configs.txt` moved to `Q2/`, `My Resources.md` → `wiki/References.md`, `Filamet Configurations.md` → `wiki/Filament-Config.md`
+- `Plugins/` dissolved — docker-compose files extracted to `wiki/assets/`, tutorial docs deleted, OctoEverywhere docker-compose deleted (no longer referenced)
+- Deleted: `Beginers/`, `Q2/Instructions.md`, `Q2/FAQ-BunnyBox&Helixscreen.md`, `Max4/Instructions.md`, `Max4/FAQ.md`, `Calibrations/`, `Printables/`, `Thanks.md`
+- No AIO_VERSION bump — docs and structure only
