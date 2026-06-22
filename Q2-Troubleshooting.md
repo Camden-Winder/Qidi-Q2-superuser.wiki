@@ -1,4 +1,4 @@
-# Troubleshooting
+# Q2 Troubleshooting
 
 ---
 
@@ -33,7 +33,6 @@ This is a network or DNS issue from the printer — not a problem with the insta
 
 - Make sure the printer has internet access, not just local network
 - Check your router's DNS settings
-- Max 4 users: apply the DNS Fix from System Optimizations (option 3 in the Max 4 AIO) — this removes the hardcoded Chinese DNS resolver that ships on the Max 4
 
 ---
 
@@ -55,7 +54,9 @@ Required:
  - Use MMU_CALIBRATE_GEAR (with gate 0 selected) to calibrate gear rotation_distance on gate: 0
 ```
 
-This is normal after a fresh BunnyBox install. Happy Hare needs to measure the gear rotation distance before it can move filament. See the [Q2 Install Guide — Section 4](Q2-Install-Guide.md#section-4--after-install) for the full calibration steps.
+This is normal after a fresh BunnyBox install. Happy Hare needs to measure the gear rotation distance before it can move filament. See the [Q2 Install Guide — Section 4](Q2-Install-Guide#section-4--after-install) for the full calibration steps.
+
+For a fresh install, running `MMU_CALIBRATE_GEAR` is not critical — the printer will work with default values. If FlowGuard starts cancelling prints that look correct, that is a sign calibration is needed. To perform a full calibration, see the [Happy Hare MMU Calibration guide](https://github.com/moggieuk/Happy-Hare/wiki/MMU-Calibration-TypeA#---step-3-calibrate-your-gear-stepper).
 
 ---
 
@@ -83,28 +84,7 @@ To get a clean baseline: restore from a Qidi factory image first, then run the A
 
 Re-run the installer. The installer detects the display service state and fixes it. If `panel_widgets` is missing from the HelixScreen settings, run **Testing → option 10** from the AIO menu (if available on your version).
 
----
-
-## `saved_variables.cfg` missing (Max 4)
-
-Create it manually. SSH into the printer and run:
-
-```bash
-cat > /home/qidi/printer_data/config/saved_variables.cfg << 'EOF'
-[Variables]
-box_count = 4
-enable_box = 0
-z_offset = 0.0
-EOF
-```
-
-Or see the full template in [Max 4 FAQ](Max4-FAQ.md#saved_variablescfg-missing).
-
----
-
-## `box_count` not readable (Max 4)
-
-Same cause as `saved_variables.cfg` missing — see above.
+If re-running the installer does not fix it, run **option 8 — Health Check** from the AIO menu. The Health Check detects and attempts to fix the display service state automatically.
 
 ---
 

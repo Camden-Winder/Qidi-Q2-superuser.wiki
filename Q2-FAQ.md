@@ -32,30 +32,6 @@ Yes. Most install paths are idempotent — running them again on an already-inst
 
 ---
 
-## `Cannot reach raw.githubusercontent.com`
+## Do I need to run SCREWS_TILT_CALCULATE?
 
-This is a network or DNS issue from the printer, not a problem with the installer. The AIO requires outbound HTTPS to GitHub to download files.
-
-Things to check:
-
-- Make sure the printer has internet access (not just local network)
-- Check your router's DNS settings
-- Max 4 users: apply the DNS Fix from System Optimizations, which removes the hardcoded Chinese DNS resolver
-
----
-
-## No stock backup exists — what do I do?
-
-`~/mudstockbackups/` is created automatically on the first AIO run. The `_FIRST_STOCK` snapshot is only as clean as your config was at that moment.
-
-If your configs were already changed before the first AIO run, the backup will contain those changes. To get a truly clean baseline, restore from a Qidi factory image first, then run the AIO to capture the clean stock config.
-
----
-
-## `QDE_004_007: Extruder not loaded` at end of print
-
-This happens when you have a Qidi Box attached but chose **Just Faster Printer** (option 2) instead of **Just Faster Box** (option 3).
-
-Just Faster Printer's `PRINT_END` doesn't call `UNLOAD_FILAMENT`, so the box system throws an error at the end of the print.
-
-To fix it: run the AIO and choose **option 3 — Just Faster Box**. See issue [#33](https://github.com/Camden-Winder/Qidi-Q2-superuser/issues/33).
+Not required after every print. It is worth running once after first setup or if you move the printer. See [Q2 Just Faster — Screw Tilt Calibration](Q2-JustFaster#screw-tilt-calibration) for a video walkthrough, or watch the [YouTube guide](https://www.youtube.com/watch?v=APAbl5PGEh0) directly.

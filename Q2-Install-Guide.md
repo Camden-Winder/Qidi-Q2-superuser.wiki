@@ -89,9 +89,8 @@ Enter selection:
 The installer backs up your config and runs the BunnyBox and HelixScreen installers. After it finishes:
 
 1. Run `FIRMWARE_RESTART` from the HelixScreen terminal or Fluidd console
-2. Run `sudo reboot` over SSH
-3. From the AIO menu, run option **8 — Health Check** to verify everything loaded correctly
-4. **First-time only:** calibrate the MMU gear steppers for each gate:
+2. From the AIO menu, run option **8 — Health Check** to verify everything loaded correctly
+3. **First-time only:** calibrate the MMU gear steppers for each gate:
    1. Mark the filament at the MMU entry point with a pen
    2. Run `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100` from the console
    3. Measure how far the filament actually moved (in mm)
@@ -105,7 +104,6 @@ The screen will switch to HelixScreen after the reboot. If the screen is black, 
 The installer backs up your config and writes the optimised macro file. After it finishes:
 
 1. Run `FIRMWARE_RESTART` from the Fluidd console or touchscreen
-2. Run a bed level and `SCREWS_TILT_CALCULATE` before your first print
 
 The stock Makerbase touchscreen UI is unchanged.
 
@@ -114,7 +112,6 @@ The stock Makerbase touchscreen UI is unchanged.
 Same as Option 2. After it finishes:
 
 1. Run `FIRMWARE_RESTART`
-2. Run a bed level and `SCREWS_TILT_CALCULATE` before your first print
 
 The stock Makerbase touchscreen UI is unchanged. The Qidi Box AMS backend remains in control.
 
@@ -140,16 +137,3 @@ Installs the Mainsail web interface, accessible at `http://<printer-ip>:100`. Th
 
 After reverting, Klipper will restart. Check the touchscreen to confirm it comes back up cleanly. The Health Check runs automatically at the end of every revert.
 
----
-
-## Section 7 — Filament Drying (BunnyBox installs only)
-
-After installing BunnyBox (option 1), drying macros are available from the HelixScreen terminal or Fluidd console. Spools rotate automatically throughout each cycle.
-
-| Macro | Temp | Time |
-|---|---|---|
-| `DRY_PLA` | 45 °C | 4 h |
-| `DRY_PETG` | 65 °C | 4 h |
-| `DRY_ABS` | 65 °C | 4 h |
-| `DRY_TPU` | 55 °C | 4 h |
-| `DRY_PA` | 70 °C | 8 h |

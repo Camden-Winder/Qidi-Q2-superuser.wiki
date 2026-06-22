@@ -1,4 +1,4 @@
-<!-- WIKI_VERSION: Wiki-RC1.05 -->
+<!-- WIKI_VERSION: Wiki-RC1.1.0 -->
 
 # Qidi Q2 Superuser — Wiki
 
@@ -14,7 +14,7 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 
 **I'm ready to install on a Max 4** → [Max4 Install Guide](Max4-Install-Guide)
 
-**I need help with something specific** → [Troubleshooting](Troubleshooting)
+**I need help with something specific** → [Q2 Troubleshooting](Q2-Troubleshooting) / [Max 4 Troubleshooting](Max4-Troubleshooting)
 
 ---
 
@@ -26,6 +26,8 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 ### Qidi Q2
 - [Q2 Install Guide](Q2-Install-Guide)
 - [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen)
+- [Q2 Just Faster](Q2-JustFaster)
+- [Q2 Troubleshooting](Q2-Troubleshooting)
 - [Q2 FAQ](Q2-FAQ)
 - [SSH Guide](SSH-Guide)
 - [Filament Config](Filament-Config)
@@ -33,6 +35,7 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 ### Qidi Max 4
 - [Max 4 Install Guide](Max4-Install-Guide)
 - [Max 4 System Optimizations](Max4-System-Optimizations)
+- [Max 4 Troubleshooting](Max4-Troubleshooting)
 - [Max 4 FAQ](Max4-FAQ)
 - [SSH Guide](SSH-Guide)
 
@@ -45,7 +48,8 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 ### Reference
 - [Printables](Printables)
 - [Calibrations](Calibrations)
-- [Troubleshooting](Troubleshooting)
+- [Q2 Troubleshooting](Q2-Troubleshooting)
+- [Max 4 Troubleshooting](Max4-Troubleshooting)
 - [References](References)
 
 ---

@@ -15,6 +15,8 @@ This guide covers installing the AIO on a stock Qidi Max 4.
 
 **Note:** The Max 4 does not support BunnyBox or HelixScreen — those are Q2-only. The Max 4 uses its stock touchscreen UI throughout.
 
+> **Community wiki:** Tuba maintains an actively updated Max 4 wiki with additional tips and guides: TODO: confirm Tuba's wiki URL with Calvin before publishing.
+
 ---
 
 ## Section 2 — Which option do I pick?

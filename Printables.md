@@ -16,11 +16,7 @@ A small, simple purge bin that fits cleanly in the chamber. Useful for multi-col
 
 Fits three sides on a single plate — run it overnight. The tabs can be printed in a contrasting color.
 
-**This is the only print that uses different slicer settings.** See the [Riser Settings](https://github.com/Camden-Winder/Qidi-Q2-superuser/blob/main/Printables/Riser%20Settings.txt) file for the specific values.
-
 - [Riser](https://www.printables.com/model/1443536-qidi-q2-riser)
-
----
 
 ## Better Handle
 

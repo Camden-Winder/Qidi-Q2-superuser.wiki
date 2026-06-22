@@ -8,7 +8,8 @@ SSH lets you run commands on your printer from your computer, over your local ne
 
 | Printer | User | Default password |
 |---|---|---|
-| Qidi Q2 | `mks` | `makerbase` |
+| Qidi Q2 (legacy_mks) | `mks` | `makerbase` |
+| Qidi Q2 (01.01.02+) | *(unverified — may be `qidi` / `qiditech`, same as Max 4)* | *(unverified)* |
 | Qidi Max 4 | `qidi` | `qiditech` |
 
 ---
@@ -80,4 +81,4 @@ The default passwords are listed in the table at the top. Passwords are case-sen
 
 **On Windows, `ssh` command not found**
 
-You may be on an older version of Windows. Install [PuTTY](https://www.putty.org/) as an alternative SSH client.
+You may be on an older version of Windows. Install [Tabby](https://tabby.sh/) — a modern, free SSH client for Windows that is significantly easier to use than PuTTY.

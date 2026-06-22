@@ -55,13 +55,17 @@ Once BunnyBox and HelixScreen are installed, normal printing works the same way 
 
 Tool changes are handled automatically from slicer-generated tool change commands. BunnyBox manages the entire sequence — unloading the current filament, loading the next, purging, and resuming the print. You don't need to do anything.
 
+For best results, tip forming can be tuned for your filament. The recommended starting point is this video:
+[Tip Forming Guide (YouTube)](https://www.youtube.com/watch?v=nXysDgHODT8&t=1392s)
+For advanced tuning, see the [Happy Hare Tip Forming documentation](https://github.com/moggieuk/Happy-Hare/wiki/Tip-Forming-and-Purging#---tuning-filament-tips).
+
 ### Jam recovery
 
 When a jam or runout is detected, HelixScreen surfaces the error on screen. Most recovery steps are available directly through the on-screen prompts — you typically don't need to manually run G-code for standard recovery. Follow the prompts on screen.
 
 ### Checking lane status
 
-The home screen widget shows which lane is loaded and displays spool color and material if you have Spoolman set up. See [Spoolman](Plugins-Spoolman.md) for filament tracking setup.
+The home screen widget shows which lane is loaded and displays spool color and material if you have Spoolman set up. See [Spoolman](Plugins-Spoolman) for filament tracking setup.
 
 ---
 

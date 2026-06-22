@@ -4,6 +4,24 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.1.0 — Wiki audit from issue #48
+
+- `Q2-Install-Guide.md` — removed `sudo reboot` step (replaced with `FIRMWARE_RESTART` only), removed `SCREWS_TILT_CALCULATE` as required after-install step, deleted Section 7 (Filament Drying)
+- `SSH-Guide.md` — added Q2 01.01.02+ credentials row (unverified placeholder), replaced PuTTY with Tabby recommendation
+- `Q2-BunnyBox-HelixScreen.md` — added tip forming links under Tool changes mid-print, fixed broken Spoolman link (removed `.md` extension)
+- `Plugins.md` — added Linux-only note
+- `Printables.md` — removed inline riser settings sentence and following `---` divider
+- `Max4-Install-Guide.md` — added Tuba's wiki reference (TODO placeholder for URL)
+- `Q2-Troubleshooting.md` — created; migrated all Q2 + shared troubleshooting content from `Troubleshooting.md`; expanded MMU calibration and HelixScreen black screen entries
+- `Max4-Troubleshooting.md` — created; migrated all Max4 + shared troubleshooting content from `Troubleshooting.md`
+- `Troubleshooting.md` — deleted (replaced by printer-specific pages above)
+- `Q2-JustFaster.md` — created; covers adaptive bed leveling, screw tilt calibration, box heater shutoff
+- `Q2-FAQ.md` — removed 3 troubleshooting entries (moved to Q2-Troubleshooting.md); added SCREWS_TILT_CALCULATE FAQ entry
+- `_Sidebar.md` — added Q2-JustFaster and Q2-Troubleshooting under Q2; added Max4-Troubleshooting under Max4; removed Troubleshooting entry; replaced **Claude** section with `[History](_claude/HANDOFF)`
+- `Home.md` — updated nav link for troubleshooting; added new pages to All Pages; replaced Troubleshooting in Reference with Q2 + Max4 variants; bumped WIKI_VERSION to Wiki-RC1.1.0
+
+---
+
 ## Wiki-RC1.05 — Sidebar control, Plugins nav page, Claude-doc hardening
 
 - Created `_Sidebar.md` — explicit sidebar with controlled nav order; suppresses `_claude/` files from the auto-generated sidebar
