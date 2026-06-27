@@ -12,7 +12,7 @@ This guide covers installing the AIO on a stock Qidi Q2.
 - SSH access to the printer — see [SSH Guide](SSH-Guide.md) if you haven't set this up yet
 - Printer connected to your network with outbound HTTPS access to GitHub
 
-**Firmware layout note:** The AIO targets the `legacy_mks` firmware layout. If the AIO detects you are on `01.01.02+` firmware, it will flag this — support for that layout is available under the `F)` menu option. If you're unsure which layout you have, the installer will tell you on the status line.
+**Firmware layout note:** The AIO targets the `legacy_mks` firmware layout. If the AIO detects you are on `01.01.02+` firmware, it will flag this — support for that layout is available under option `10)` in the main menu. If you're unsure which layout you have, the installer will tell you on the status line.
 
 ---
 
@@ -53,20 +53,20 @@ The installer will show a disclaimer screen, then the main menu:
 
 ```
 ============================================
-   Qidi Q2 Superuser - AIO Setup Menu (RC2.48)
+   Qidi Q2 Superuser - AIO Setup Menu (RC2.55)
 ============================================
   Just Faster: not found | BunnyBox: not found | Helixscreen: not found
-  IdleFan: off | BoxWrite: off | Mainsail: not found | Camera: off
+  BoxWrite: off | Mainsail: not found | Camera: off
   Firmware: legacy mks layout
 --------------------------------------------
   INSTALL
    1) Install BunnyBox & HelixScreen    (Q2 with Qidi Box)
    2) Install Just Faster Printer       (Q2 without Box)
    3) Install Just Faster Box           (Q2 with Qidi Box, no BunnyBox)
+   4) Update Macros                     (re-fetch AOI macro files)
   UNINSTALL
-   4) Revert to Backup                  (full uninstall + restore stock)
+   5) Revert to Backup                  (full uninstall + restore stock)
   ADDONS
-   5) Idle Fan Shutdown                 (10m idle, temp-gated)
    6) Mainsail                          (web UI on port 100)
   INFO
    7) About
@@ -74,7 +74,7 @@ The installer will show a disclaimer screen, then the main menu:
   TESTING
    9) Testing
   FIRMWARE
-   F) 01.01.02+ / qidi firmware
+   10) 01.01.02+ / qidi firmware
    0) Exit
 ============================================
 Enter selection:
@@ -119,21 +119,25 @@ The stock Makerbase touchscreen UI is unchanged. The Qidi Box AMS backend remain
 
 ## Section 5 — Addons
 
-These can be toggled at any time from the main menu, regardless of which install path you chose.
+These can be run at any time from the main menu, regardless of which install path you chose.
 
-**Option 5 — Idle Fan Shutdown**
+**Option 4 — Update Macros**
 
-Shuts off fans and heaters after 10 minutes of idle, but only once all temperatures have dropped to safe levels. Safe to enable on any install path.
+Re-fetches all AOI-owned macro files for your installed group (BunnyBox, Just Faster Printer, or Just Faster Box). Useful after a new AOI version ships with macro improvements. You will be prompted to confirm before any files are overwritten.
 
 **Option 6 — Mainsail**
 
 Installs the Mainsail web interface, accessible at `http://<printer-ip>:100`. The stock Qidi UI on port 80 is not affected. Includes a camera proxy so the webcam stream works in Mainsail.
 
+**Idle fan shutdown**
+
+The 5-minute idle fan and heater shutdown is now built into all install paths by default — no separate addon step is needed.
+
 ---
 
 ## Section 6 — Reverting
 
-**Option 4 — Revert to Backup** uninstalls everything the AIO installed and restores your config from the `_FIRST_STOCK` backup taken on the very first AIO run. This gets you back to factory stock, including re-enabling the stock Makerbase UI.
+**Option 5 — Revert to Backup** uninstalls everything the AIO installed and restores your config from the `_FIRST_STOCK` backup taken on the very first AIO run. This gets you back to factory stock, including re-enabling the stock Makerbase UI.
 
 After reverting, Klipper will restart. Check the touchscreen to confirm it comes back up cleanly. The Health Check runs automatically at the end of every revert.
 

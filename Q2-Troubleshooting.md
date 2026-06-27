@@ -84,7 +84,11 @@ To get a clean baseline: restore from a Qidi factory image first, then run the A
 
 Re-run the installer. The installer detects the display service state and fixes it. If `panel_widgets` is missing from the HelixScreen settings, run **Testing → option 10** from the AIO menu (if available on your version).
 
-If re-running the installer does not fix it, run **option 8 — Health Check** from the AIO menu. The Health Check detects and attempts to fix the display service state automatically.
+If re-running the installer does not fix it, try:
+```bash
+sudo systemctl restart helixscreen
+```
+Or run **option 8 — Health Check** from the AIO menu — the Health Check now attempts an automatic HelixScreen restart when the service is found inactive, and reports the result.
 
 ---
 

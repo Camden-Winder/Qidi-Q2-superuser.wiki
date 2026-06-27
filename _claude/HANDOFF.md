@@ -4,6 +4,15 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.11 — AOI menu and feature updates (RC2.51–RC2.55)
+
+- `Q2-Install-Guide.md` — updated menu preview to RC2.55 layout; replaced `F)` reference with `10)`; replaced Section 5 (removed Idle Fan addon, added Update Macros and idle shutdown note); fixed Section 6 Revert option number (4 → 5)
+- `Q2-Troubleshooting.md` — updated HelixScreen black screen entry to reflect RC2.49 auto-restart in Health Check
+- `Q2-FAQ.md` — added Update Macros (option 4) and aoi.ini FAQ entries
+- `Home.md` — bumped WIKI_VERSION to Wiki-RC1.11
+
+---
+
 ## Wiki-RC1.1.0 — Wiki audit from issue #48
 
 - `Q2-Install-Guide.md` — removed `sudo reboot` step (replaced with `FIRMWARE_RESTART` only), removed `SCREWS_TILT_CALCULATE` as required after-install step, deleted Section 7 (Filament Drying)
