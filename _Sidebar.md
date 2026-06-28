@@ -10,6 +10,7 @@
 - [Q2 Just Faster](Q2-JustFaster)
 - [Q2 Troubleshooting](Q2-Troubleshooting)
 - [Q2 FAQ](Q2-FAQ)
+- [Q2 Resources](Q2-Resources)
 - [SSH Guide](SSH-Guide)
 - [Filament Config](Filament-Config)
 

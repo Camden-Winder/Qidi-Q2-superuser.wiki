@@ -4,6 +4,15 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.12 — Q2 Resources page
+
+- `Q2-Resources.md` created — CAD and media downloads (Google Drive primary, GitHub Release backup), file naming convention, attribution
+- `_Sidebar.md` — added Q2 Resources after Q2 FAQ in Qidi Q2 section
+- `Home.md` — added Q2 Resources to All Pages; bumped WIKI_VERSION to Wiki-RC1.12
+- GitHub Release `resources-v1.0` created with CAD, Media, and Mainline Configs zip assets plus standalone Attribution.md and Readme.md
+
+---
+
 ## Wiki-RC1.11 — AOI menu and feature updates (RC2.51–RC2.55)
 
 - `Q2-Install-Guide.md` — updated menu preview to RC2.55 layout; replaced `F)` reference with `10)`; replaced Section 5 (removed Idle Fan addon, added Update Macros and idle shutdown note); fixed Section 6 Revert option number (4 → 5)

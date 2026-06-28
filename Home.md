@@ -1,4 +1,4 @@
-<!-- WIKI_VERSION: Wiki-RC1.11 -->
+<!-- WIKI_VERSION: Wiki-RC1.12 -->
 
 # Qidi Q2 Superuser — Wiki
 
@@ -29,6 +29,7 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 - [Q2 Just Faster](Q2-JustFaster)
 - [Q2 Troubleshooting](Q2-Troubleshooting)
 - [Q2 FAQ](Q2-FAQ)
+- [Q2 Resources](Q2-Resources)
 - [SSH Guide](SSH-Guide)
 - [Filament Config](Filament-Config)
 
