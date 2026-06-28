@@ -27,7 +27,7 @@ Files follow a consistent naming scheme:
 
 ## Attribution
 
-- **Sunny** — Q2 and Qidi Box teardown documentation
 - **GeJe** — modding guides, knowledge, CAD files, and pictures/videos
 - **M13** — Q2 CAD file collection
-- **Miraris** — mainline configs
+- **Miraris** — mainline config
+- **Sunny** — Q2 and Qidi Box teardown documentation
