@@ -11,9 +11,9 @@ Community-contributed hardware resources for the Qidi Q2 — CAD files, teardown
 
 | Package | Contents | Download |
 |---------|----------|----------|
-| CAD | STEP files for Q2 printhead, carriage, bed, hotend, mounts | [Google Drive](https://drive.google.com/drive/folders/16hUym800noWvpKwMFWEr5gk_x2ALOi1P?usp=sharing) / [GitHub](https://github.com/Camden-Winder/Qidi-Q2-superuser/releases/tag/resources-v1.0) |
+| CAD | STEP files for Q2 printhead, carriage, bed, hotend, mounts | [Google Drive](https://drive.google.com/drive/folders/1AXkpNIqoaPM4PFdFIkFbDwzJUhCaZWq7?usp=drive_link) / [GitHub](https://github.com/Camden-Winder/Qidi-Q2-superuser/releases/tag/resources-v1.0) |
 | Media | Teardown photos and videos — Q2 and Qidi Box | [Google Drive](https://drive.google.com/drive/folders/16hUym800noWvpKwMFWEr5gk_x2ALOi1P?usp=sharing) / [GitHub](https://github.com/Camden-Winder/Qidi-Q2-superuser/releases/tag/resources-v1.0) |
-| Mainline Configs | Stock Klipper configs for reference | [Google Drive](https://drive.google.com/drive/folders/16hUym800noWvpKwMFWEr5gk_x2ALOi1P?usp=sharing) / [GitHub](https://github.com/Camden-Winder/Qidi-Q2-superuser/releases/tag/resources-v1.0) |
+| Mainline Configs | Stock Klipper configs for reference | [Google Drive](https://drive.google.com/drive/folders/1m2vQhH87xWWnkICM4Cg23dyq_Eo6aYzk?usp=sharing) / [GitHub](https://github.com/Camden-Winder/Qidi-Q2-superuser/releases/tag/resources-v1.0) |
 
 ---
 
