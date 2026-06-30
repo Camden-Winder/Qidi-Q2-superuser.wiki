@@ -4,6 +4,13 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.14 — Menu preview updated for RC2.62
+
+- `Q2-Install-Guide.md` — updated menu preview block to RC2.62 layout (version string, removed Camera status line, added option 6 Uninstall Mainsail, renumbered 7–11); updated "option 8 — Health Check" reference to "option 9"
+- `Home.md` — bumped WIKI_VERSION to Wiki-RC1.14
+
+---
+
 ## Wiki-RC1.13 — Mainsail required for box controls
 
 - `Q2-BunnyBox-HelixScreen.md` — added "Mainsail is required for box controls" section after the BunnyBox intro. Clarifies that Qidi's stock UI and Fluidd fork only recognize Qidi's own box software, so Mainsail is needed for box controls/detection in Fluidd and Qidi Studio when running BunnyBox.

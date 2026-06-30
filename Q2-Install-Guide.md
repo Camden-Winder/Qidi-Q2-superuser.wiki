@@ -53,10 +53,10 @@ The installer will show a disclaimer screen, then the main menu:
 
 ```
 ============================================
-   Qidi Q2 Superuser - AIO Setup Menu (RC2.55)
+   Qidi Q2 Superuser - AIO Setup Menu (RC2.62)
 ============================================
   Just Faster: not found | BunnyBox: not found | Helixscreen: not found
-  BoxWrite: off | Mainsail: not found | Camera: off
+  BoxWrite: off | Mainsail: not found
   Firmware: legacy mks layout
 --------------------------------------------
   INSTALL
@@ -66,15 +66,16 @@ The installer will show a disclaimer screen, then the main menu:
    4) Update Macros                     (re-fetch AOI macro files)
   UNINSTALL
    5) Revert to Backup                  (full uninstall + restore stock)
+   6) Uninstall Mainsail                (remove web UI only)
   ADDONS
-   6) Mainsail                          (web UI on port 100)
+   7) Mainsail                          (web UI on port 100)
   INFO
-   7) About
-   8) Health Check / Run Verifiers
+   8) About
+   9) Health Check / Run Verifiers
   TESTING
-   9) Testing
+   10) Testing
   FIRMWARE
-   10) 01.01.02+ / qidi firmware
+   11) 01.01.02+ / qidi firmware
    0) Exit
 ============================================
 Enter selection:
@@ -89,7 +90,7 @@ Enter selection:
 The installer backs up your config and runs the BunnyBox and HelixScreen installers. After it finishes:
 
 1. Run `FIRMWARE_RESTART` from the HelixScreen terminal or Fluidd console
-2. From the AIO menu, run option **8 — Health Check** to verify everything loaded correctly
+2. From the AIO menu, run option **9 — Health Check** to verify everything loaded correctly
 3. **First-time only:** calibrate the MMU gear steppers for each gate:
    1. Mark the filament at the MMU entry point with a pen
    2. Run `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100` from the console
