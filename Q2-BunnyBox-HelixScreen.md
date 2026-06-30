@@ -17,6 +17,12 @@ BunnyBox requires HelixScreen. The stock Qidi touchscreen UI does not support it
 
 [BunnyBox Documentation](https://github.com/Wazzup77/Bunny-Box)
 
+## Mainsail is required for box controls
+
+When using BunnyBox, you also need to install Mainsail (option 6 in the AIO menu) to get on-screen controls for the box. The stock Qidi UI (and Qidi's fork of Fluidd) only recognizes Qidi's own software talking to the box hardware — it does not detect or display controls when BunnyBox is managing the box instead. HelixScreen handles touchscreen controls, but Mainsail's web interface is what gives you the equivalent of Qidi's box panel for BunnyBox.
+
+If you skip the Mainsail install, BunnyBox will still function correctly via macros and HelixScreen, but you'll be missing the web-based box control panel.
+
 ---
 
 ## What is HelixScreen?

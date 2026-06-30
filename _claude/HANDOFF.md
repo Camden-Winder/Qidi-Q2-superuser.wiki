@@ -4,6 +4,14 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.13 — Mainsail required for box controls
+
+- `Q2-BunnyBox-HelixScreen.md` — added "Mainsail is required for box controls" section after the BunnyBox intro. Clarifies that Qidi's stock UI and Fluidd fork only recognize Qidi's own box software, so Mainsail is needed for box controls/detection in Fluidd and Qidi Studio when running BunnyBox.
+
+References #74
+
+---
+
 ## Wiki-RC1.12 — Q2 Resources page
 
 - `Q2-Resources.md` created — CAD and media downloads (Google Drive primary, GitHub Release backup), file naming convention, attribution
