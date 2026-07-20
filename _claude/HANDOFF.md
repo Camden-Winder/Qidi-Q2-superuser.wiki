@@ -4,6 +4,16 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.15 — Menu preview updated for RC3.00 (firmware submenu collapse)
+
+- `Q2-Install-Guide.md` — updated menu preview block to RC3.00 layout (version string, removed `FIRMWARE` section and item `11) 01.01.02+ / qidi firmware` — options 2 and 3 now auto-detect firmware layout and route internally, so there is no separate firmware submenu). Updated the "Firmware layout note" in Section 1 to match.
+- `Home.md` — bumped WIKI_VERSION to Wiki-RC1.15
+- Supersedes the two outstanding AOI-repo `HANDOFF.md` carry-forward items about the stale RC2.52 menu renumbering — this update captures the current (post-collapse) layout in one pass.
+
+References Qidi-Q2-superuser AOI RC3.00
+
+---
+
 ## Wiki-RC1.14 — Menu preview updated for RC2.62
 
 - `Q2-Install-Guide.md` — updated menu preview block to RC2.62 layout (version string, removed Camera status line, added option 6 Uninstall Mainsail, renumbered 7–11); updated "option 8 — Health Check" reference to "option 9"

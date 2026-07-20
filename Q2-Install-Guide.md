@@ -12,7 +12,7 @@ This guide covers installing the AIO on a stock Qidi Q2.
 - SSH access to the printer — see [SSH Guide](SSH-Guide.md) if you haven't set this up yet
 - Printer connected to your network with outbound HTTPS access to GitHub
 
-**Firmware layout note:** The AIO targets the `legacy_mks` firmware layout. If the AIO detects you are on `01.01.02+` firmware, it will flag this — support for that layout is available under option `10)` in the main menu. If you're unsure which layout you have, the installer will tell you on the status line.
+**Firmware layout note:** The AIO supports both the `legacy_mks` firmware layout and `01.01.02+` firmware. Options 2 (Just Faster Printer) and 3 (Just Faster Box) automatically detect your layout and route to the correct install path — no separate menu needed. Option 1 (BunnyBox + HelixScreen) is currently `legacy_mks`-only. If you're unsure which layout you have, the installer will tell you on the status line.
 
 ---
 
@@ -53,7 +53,7 @@ The installer will show a disclaimer screen, then the main menu:
 
 ```
 ============================================
-   Qidi Q2 Superuser - AIO Setup Menu (RC2.62)
+   Qidi Q2 Superuser - AIO Setup Menu (RC3.00)
 ============================================
   Just Faster: not found | BunnyBox: not found | Helixscreen: not found
   BoxWrite: off | Mainsail: not found
@@ -74,12 +74,12 @@ The installer will show a disclaimer screen, then the main menu:
    9) Health Check / Run Verifiers
   TESTING
    10) Testing
-  FIRMWARE
-   11) 01.01.02+ / qidi firmware
    0) Exit
 ============================================
 Enter selection:
 ```
+
+Options 2 and 3 automatically detect `01.01.02+` firmware and route to the correct install path — there is no separate firmware submenu.
 
 ---
 
