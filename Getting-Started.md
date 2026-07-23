@@ -22,7 +22,7 @@ The Q2 already runs Klipper and Moonraker — the same open-source 3D printer fi
 
 ## What is SSH and do I need it?
 
-SSH is a way to run commands on your printer from your computer, over your local network. You need it to run the AIO installer. See the [SSH Guide](SSH-Guide.md) for step-by-step instructions.
+SSH is a way to run commands on your printer from your computer, over your local network. You need it to run the AIO installer. See the [SSH Guide](SSH-Guide) for step-by-step instructions.
 
 ---
 
@@ -86,11 +86,11 @@ If you're not using Qidi's own filament — and even if you are — tuning your 
 
 These prints improve the Q2's usability and are a good first print once everything is running.
 
-[Printable Upgrades](Printables.md)
+[Printable Upgrades](Printables)
 
 ---
 
 ## What's next?
 
-- Ready to install the AIO on your Q2 → [Q2 Install Guide](Q2-Install-Guide.md)
-- Need help with SSH first → [SSH Guide](SSH-Guide.md)
+- Ready to install the AIO on your Q2 → [Q2 Install Guide](Q2-Install-Guide)
+- Need help with SSH first → [SSH Guide](SSH-Guide)

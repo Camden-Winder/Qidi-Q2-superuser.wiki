@@ -9,7 +9,7 @@ This guide covers installing the AIO on a stock Qidi Q2.
 **Requirements:**
 
 - Qidi Q2 running stock Klipper firmware (legacy_mks layout)
-- SSH access to the printer — see [SSH Guide](SSH-Guide.md) if you haven't set this up yet
+- SSH access to the printer — see [SSH Guide](SSH-Guide) if you haven't set this up yet
 - Printer connected to your network with outbound HTTPS access to GitHub
 
 **Firmware layout note:** The AIO supports both the `legacy_mks` firmware layout and `01.01.02+` firmware. Options 2 (Just Faster Printer) and 3 (Just Faster Box) automatically detect your layout and route to the correct install path — no separate menu needed. Option 1 (BunnyBox + HelixScreen) is currently `legacy_mks`-only. If you're unsure which layout you have, the installer will tell you on the status line.
@@ -85,36 +85,9 @@ Options 2 and 3 automatically detect `01.01.02+` firmware and route to the corre
 
 ## Section 4 — After Install
 
-### Option 1 — BunnyBox + HelixScreen
+**Option 1 — BunnyBox + HelixScreen:** see [Q2 BunnyBox & HelixScreen](Q2-BunnyBox-HelixScreen) for post-install steps, including first-time MMU gear calibration.
 
-The installer backs up your config and runs the BunnyBox and HelixScreen installers. After it finishes:
-
-1. Run `FIRMWARE_RESTART` from the HelixScreen terminal or Fluidd console
-2. From the AIO menu, run option **9 — Health Check** to verify everything loaded correctly
-3. **First-time only:** calibrate the MMU gear steppers for each gate:
-   1. Mark the filament at the MMU entry point with a pen
-   2. Run `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100` from the console
-   3. Measure how far the filament actually moved (in mm)
-   4. Re-run with the measured value: `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100 MEASURED=<mm>`
-   5. Repeat steps 1–4 for each gate (`GATE=1`, `GATE=2`, etc.)
-
-The screen will switch to HelixScreen after the reboot. If the screen is black, re-run the installer — it will detect and fix the display service state.
-
-### Option 2 — Just Faster Printer
-
-The installer backs up your config and writes the optimised macro file. After it finishes:
-
-1. Run `FIRMWARE_RESTART` from the Fluidd console or touchscreen
-
-The stock Makerbase touchscreen UI is unchanged.
-
-### Option 3 — Just Faster Box
-
-Same as Option 2. After it finishes:
-
-1. Run `FIRMWARE_RESTART`
-
-The stock Makerbase touchscreen UI is unchanged. The Qidi Box AMS backend remains in control.
+**Options 2 and 3 — Just Faster Printer / Just Faster Box:** see [Q2 Just Faster](Q2-JustFaster) for post-install steps.
 
 ---
 

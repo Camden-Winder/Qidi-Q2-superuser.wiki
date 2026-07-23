@@ -2,7 +2,7 @@
 
 ---
 
-## What does Health Check (option 8) actually check?
+## What does Health Check (option 9) actually check?
 
 The Health Check runs a suite of verifiers across your Klipper config:
 
@@ -64,3 +64,22 @@ install_date=2026-06-27
 ```
 
 This file replaces the old empty `.aio_installed` marker used in versions before RC2.52.
+
+---
+
+## What does "disable unnecessary processes" do?
+
+Every install path (BunnyBox, Just Faster Printer, Just Faster Box) ends with an optional prompt: **"Would you like to disable unnecessary processes? (recommended)"**. Answering yes disables and masks background services that aren't needed for normal printing:
+
+- `algo_app`, `QIDILink-client` — Qidi app / AI-detection services
+- `bluetoothd`, `pulseaudio` — Bluetooth and audio, unused on a headless printer
+- `lightdm` — display manager (not needed for Klipper's display stack)
+- `xl2tpd`, `strongswan`, `openvpn` — VPN services
+- `triggerhappy` — hotkey daemon (the printer has no physical buttons for it to watch)
+- `packagekit` — background package-manager polling
+
+It does **not** touch `QD_Q2` (touchscreen) or `polkitd` (required by Moonraker) — both stay running.
+
+On **01.01.02+ firmware**, answering yes also applies a fix for animated loading-spinner GIFs in the stock touchscreen UI, which otherwise decode continuously in the background and use 50%+ of a CPU core even when idle. This only affects the spinner animation. See [Making qidiclient suck less](https://github.com/thelegendtubaguy/QidiMax4CommunityWiki/blob/main/docs/mods/making_qidiclient_suck_less.md) for the technical writeup.
+
+Answering no skips both changes. You can re-run any install path later to be asked again.

@@ -1,6 +1,6 @@
 # Filament Config
 
-This page explains how to reorder filament entries so you can add vendors and move the filaments you use most to the top of the printer menu. This applies to both the Q2 and Max 4.
+This page explains how to reorder filament entries so you can add vendors and move the filaments you use most to the top of the printer menu. This applies to the Q2.
 
 **Quick video walkthrough:** [Short demo video](https://www.youtube.com/watch?v=MS9I-vYy4Fs)
 

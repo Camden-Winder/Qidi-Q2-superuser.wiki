@@ -2,6 +2,36 @@
 
 ---
 
+## What is done?
+
+The main features of this install are Bunny Box and Helixscreen (see below).
+Other features are
+- Faster `print_start` start (compatible with Bunny Box)
+- Better `print_end`
+    - Lowers the bed all the way down
+    - Begins a timer for idle fan shutdowns that leaves the box on
+- Disables unused processes so the system runs better
+
+## After Install
+
+The installer backs up your config and runs the BunnyBox and HelixScreen installers. After it finishes:
+
+1. Run `FIRMWARE_RESTART` from the HelixScreen terminal or Fluidd console.
+2. From the AIO menu, run **option 9 — Health Check** to verify everything loaded correctly.
+3. **First-time only — calibrate the MMU gear steppers for each gate:**
+   1. Mark the filament at the MMU entry point with a pen
+   2. Run `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100` from the console
+   3. Measure how far the filament actually moved (in mm)
+   4. Re-run with the measured value: `MMU_CALIBRATE_GEAR GATE=0 LENGTH=100 MEASURED=<mm>`
+   5. Repeat steps 1–4 for each gate (`GATE=1`, `GATE=2`, etc.)
+
+   For the full calibration walkthrough, see the upstream [Happy Hare MMU Calibration guide](https://github.com/moggieuk/Happy-Hare/wiki/MMU-Calibration-TypeA#---step-3-calibrate-your-gear-stepper).
+4. If prompted **"Would you like to disable unnecessary processes? (recommended)"**, answering yes is safe for normal Q2 use. See [Q2 FAQ](Q2-FAQ) for exactly what it disables.
+
+The screen will switch to HelixScreen after the restart. If the screen is black, re-run the installer — it detects and fixes the display service state.
+
+**Firmware note:** BunnyBox + HelixScreen is currently `legacy_mks`-only. On 01.01.02+ firmware, use [Just Faster Printer or Just Faster Box](Q2-JustFaster) instead.
+
 ## What is BunnyBox?
 
 BunnyBox is a community firmware replacement for the Qidi Box (the multi-material unit that comes with the Q2). It's built on top of Happy Hare, which is the same MMU management layer used by projects like ERCF and Box Turtle.
@@ -27,7 +57,7 @@ If you skip the Mainsail install, BunnyBox will still function correctly via mac
 
 ## What is HelixScreen?
 
-HelixScreen is a replacement UI for the Qidi Q2's touchscreen, built specifically for the Q2's hardware.
+HelixScreen is a replacement UI for the Qidi Q2's touchscreen.
 
 Compared to the stock Qidi screen software, HelixScreen gives you:
 
@@ -43,19 +73,6 @@ Compared to the stock Qidi screen software, HelixScreen gives you:
 ## Day-to-day usage
 
 Once BunnyBox and HelixScreen are installed, normal printing works the same way — slice in Orca, send to the printer, and hit start. The differences show up in how the box system behaves.
-
-### Loading filament
-
-1. From the HelixScreen home screen, select the lane you want to load
-2. Tap **Load** (or run `LOAD_FILAMENT` from the console)
-3. BunnyBox manages the handoff between the MMU gears and the extruder automatically
-4. The lane status widget updates once filament is confirmed loaded
-
-### Unloading filament
-
-1. Select the loaded lane in HelixScreen
-2. Tap **Unload** (or run `UNLOAD_FILAMENT` from the console)
-3. BunnyBox retracts the filament back to the gate cleanly
 
 ### Tool changes mid-print
 

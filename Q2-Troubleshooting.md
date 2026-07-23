@@ -10,7 +10,7 @@ Run:
 journalctl -u klipper -n 50 --no-pager
 ```
 
-Look for `Option '...' is not valid in section '...'` or `Unable to open config file` errors. Then run **option 8 — Health Check** from the AIO menu; it detects and offers to fix the most common causes, including orphan includes, duplicate macro definitions, and invalid Klipper options.
+Look for `Option '...' is not valid in section '...'` or `Unable to open config file` errors. Then run **option 9 — Health Check** from the AIO menu; it detects and offers to fix the most common causes, including orphan includes, duplicate macro definitions, and invalid Klipper options.
 
 ---
 
@@ -23,7 +23,7 @@ journalctl -u makerbase-client -n 50 --no-pager
 journalctl -u lightdm -n 50 --no-pager
 ```
 
-The Health Check runs automatically at the end of every revert and prints recent display service logs if the stock UI doesn't come back. Re-running option 8 from the AIO menu will re-check and attempt to fix the display service state.
+The Health Check runs automatically at the end of every revert and prints recent display service logs if the stock UI doesn't come back. Re-running option 9 from the AIO menu will re-check and attempt to fix the display service state.
 
 ---
 
@@ -54,7 +54,7 @@ Required:
  - Use MMU_CALIBRATE_GEAR (with gate 0 selected) to calibrate gear rotation_distance on gate: 0
 ```
 
-This is normal after a fresh BunnyBox install. Happy Hare needs to measure the gear rotation distance before it can move filament. See the [Q2 Install Guide — Section 4](Q2-Install-Guide#section-4--after-install) for the full calibration steps.
+This is normal after a fresh BunnyBox install. Happy Hare needs to measure the gear rotation distance before it can move filament. See [Q2 BunnyBox & HelixScreen — After Install](Q2-BunnyBox-HelixScreen#after-install) for the full calibration steps.
 
 For a fresh install, running `MMU_CALIBRATE_GEAR` is not critical — the printer will work with default values. If FlowGuard starts cancelling prints that look correct, that is a sign calibration is needed. To perform a full calibration, see the [Happy Hare MMU Calibration guide](https://github.com/moggieuk/Happy-Hare/wiki/MMU-Calibration-TypeA#---step-3-calibrate-your-gear-stepper).
 
@@ -88,7 +88,7 @@ If re-running the installer does not fix it, try:
 ```bash
 sudo systemctl restart helixscreen
 ```
-Or run **option 8 — Health Check** from the AIO menu — the Health Check now attempts an automatic HelixScreen restart when the service is found inactive, and reports the result.
+Or run **option 9 — Health Check** from the AIO menu — the Health Check now attempts an automatic HelixScreen restart when the service is found inactive, and reports the result.
 
 ---
 

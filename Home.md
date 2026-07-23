@@ -1,8 +1,8 @@
-<!-- WIKI_VERSION: Wiki-RC1.15 -->
+<!-- WIKI_VERSION: Wiki-RC1.16 -->
 
 # Qidi Q2 Superuser — Wiki
 
-Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-One Installer sets up faster macros, an optional modern touchscreen UI, multi-material support, and a full backup/restore safety net — all from a single SSH command, with no hand-editing config files.
+Everything you need to get more out of your Qidi Q2. The All-in-One Installer sets up faster macros, an optional modern touchscreen UI, multi-material support, and a full backup/restore safety net — all from a single SSH command, with no hand-editing config files.
 
 ---
 
@@ -12,9 +12,7 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 
 **I'm ready to install on a Q2** → [Q2 Install Guide](Q2-Install-Guide)
 
-**I'm ready to install on a Max 4** → [Max4 Install Guide](Max4-Install-Guide)
-
-**I need help with something specific** → [Q2 Troubleshooting](Q2-Troubleshooting) / [Max 4 Troubleshooting](Max4-Troubleshooting)
+**I need help with something specific** → [Q2 Troubleshooting](Q2-Troubleshooting)
 
 ---
 
@@ -33,13 +31,6 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 - [SSH Guide](SSH-Guide)
 - [Filament Config](Filament-Config)
 
-### Qidi Max 4
-- [Max 4 Install Guide](Max4-Install-Guide)
-- [Max 4 System Optimizations](Max4-System-Optimizations)
-- [Max 4 Troubleshooting](Max4-Troubleshooting)
-- [Max 4 FAQ](Max4-FAQ)
-- [SSH Guide](SSH-Guide)
-
 ### Plugins & Add-ons
 - [Plugins](Plugins)
 - [Spoolman](Plugins-Spoolman)
@@ -50,7 +41,6 @@ Everything you need to get more out of your Qidi Q2 or Qidi Max 4. The All-in-On
 - [Printables](Printables)
 - [Calibrations](Calibrations)
 - [Q2 Troubleshooting](Q2-Troubleshooting)
-- [Max 4 Troubleshooting](Max4-Troubleshooting)
 - [References](References)
 
 ---

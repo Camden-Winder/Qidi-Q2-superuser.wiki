@@ -1,6 +1,26 @@
 # Q2 Just Faster
 
+## What is done
+
+- Faster `print_start` start (compatible with Bunny Box)
+- Better `print_end`
+    - Lowers the bed all the way down
+    - Begins a timer for idle fan shutdowns that leaves the box on
+- Disables unused processes so the system runs faster
+
 Day-to-day usage tips for **Just Faster Printer** (option 2) and **Just Faster Box** (option 3) installs.
+
+---
+
+## After Install
+
+The installer backs up your config and writes the optimised macro files. After it finishes:
+
+1. If prompted **"Would you like to disable unnecessary processes? (recommended)"**, answering yes is safe for normal Q2 use. See [Q2 FAQ](Q2-FAQ) for exactly what it disables.
+2. On **01.01.02+ firmware**, saying yes to that prompt also applies a fix for the stock touchscreen's animated loading spinners, which otherwise run continuously in the background even when idle. This only stops the spinner animation — nothing else about the stock UI changes.
+3. Run `FIRMWARE_RESTART` from the Fluidd console or touchscreen.
+
+The stock touchscreen UI is unchanged for both Just Faster Printer and Just Faster Box.
 
 ---
 

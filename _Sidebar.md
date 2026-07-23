@@ -14,13 +14,6 @@
 - [SSH Guide](SSH-Guide)
 - [Filament Config](Filament-Config)
 
-**Qidi Max 4**
-- [Max 4 Install Guide](Max4-Install-Guide)
-- [Max 4 System Optimizations](Max4-System-Optimizations)
-- [Max 4 Troubleshooting](Max4-Troubleshooting)
-- [Max 4 FAQ](Max4-FAQ)
-- [SSH Guide](SSH-Guide)
-
 ---
 
 [Plugins](Plugins)

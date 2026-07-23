@@ -4,6 +4,20 @@ Newest entries at top. Each entry covers one session's changes to the wiki repo.
 
 ---
 
+## Wiki-RC1.16 — Section 4 redirect, after-install content, Max4 removed entirely
+
+- `Q2-Install-Guide.md` — shrank "Section 4 — After Install" to two redirect lines pointing at `Q2-BunnyBox-HelixScreen` (option 1) and `Q2-JustFaster` (options 2/3); fixed the `(SSH-Guide.md)` link to omit the extension.
+- `Q2-JustFaster.md` — full content replacement: added a "What is done" summary and an "After Install" section (disable-unnecessary-processes prompt, 01.01.02+ spinner-fix note, `FIRMWARE_RESTART`) ahead of the existing usage-tips content.
+- `Q2-BunnyBox-HelixScreen.md` — full content replacement: added a "What is done?" summary and an "After Install" section (restart, Health Check, first-time MMU gear calibration with a redirect to the upstream Happy Hare calibration guide for the full walkthrough, disable-unnecessary-processes prompt, `legacy_mks`-only firmware note) ahead of the existing feature content.
+- `Q2-FAQ.md` — added a new "What does 'disable unnecessary processes' do?" entry (AIO RC3.00 feature, previously undocumented); fixed the stale "Health Check (option 8)" heading to "(option 9)".
+- `Q2-Troubleshooting.md` — fixed three stale "option 8" references to "option 9"; repointed the MMU-calibration link from the now-removed `Q2-Install-Guide#section-4--after-install` anchor to `Q2-BunnyBox-HelixScreen#after-install`.
+- `Getting-Started.md` — fixed four internal links that included the `.md` extension (`SSH-Guide` ×2, `Printables`, `Q2-Install-Guide`) — GitHub Wiki routes `.md`-suffixed links to the raw file view instead of the rendered page (`_claude/LESSONS.md` [W003]).
+- **Max4 removed entirely from the wiki:** deleted `Max4-Install-Guide.md`, `Max4-FAQ.md`, `Max4-System-Optimizations.md`, `Max4-Troubleshooting.md`. `Home.md` — dropped the Max 4 intro clause, the Max4 install-guide link, the Max4 troubleshooting link, the entire "Qidi Max 4" page-index block, and the duplicate Max4 troubleshooting reference line; bumped `WIKI_VERSION` to Wiki-RC1.16. `_Sidebar.md` — removed the "Qidi Max 4" link block. `SSH-Guide.md` — reworded Max4-specific mentions to describe the `legacy_mks` vs `01.01.02+` firmware distinction instead of printer model, preserving the credentials/prompt context for Q2 01.01.02+ users without naming Max4. `Filament-Config.md` — dropped the Max4 clause from the intro line.
+
+References Qidi-Q2-superuser main-repo docs-only session (Max4 removal)
+
+---
+
 ## Wiki-RC1.15 — Menu preview updated for RC3.00 (firmware submenu collapse)
 
 - `Q2-Install-Guide.md` — updated menu preview block to RC3.00 layout (version string, removed `FIRMWARE` section and item `11) 01.01.02+ / qidi firmware` — options 2 and 3 now auto-detect firmware layout and route internally, so there is no separate firmware submenu). Updated the "Firmware layout note" in Section 1 to match.
