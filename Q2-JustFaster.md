@@ -2,7 +2,7 @@
 
 ## What is done
 
-- Faster `print_start` start (compatible with Bunny Box)
+- Faster `print_start` start
 - Better `print_end`
     - Lowers the bed all the way down
     - Begins a timer for idle fan shutdowns that leaves the box on
