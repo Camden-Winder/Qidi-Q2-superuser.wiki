@@ -72,9 +72,9 @@ Then reconnect.
 
 ---
 
-## No stock backup exists (`~/mudstockbackups/` empty or missing)
+## No stock snapshot exists (`~/aio_config_backup/` empty or missing)
 
-The backup is taken on the first AIO run. If your configs were already changed before the first run, the backup will include those changes — or the directory may not exist yet.
+The snapshot is taken on the first AIO run. If your configs were already changed before the first run, the snapshot will include those changes — or the directory may not exist yet. Revert to Backup refuses to run if it is missing or empty.
 
 To get a clean baseline: restore from a Qidi factory image first, then run the AIO to capture a clean stock snapshot.
 
@@ -82,7 +82,7 @@ To get a clean baseline: restore from a Qidi factory image first, then run the A
 
 ## HelixScreen shows black screen after install
 
-Re-run the installer. The installer detects the display service state and fixes it. If `panel_widgets` is missing from the HelixScreen settings, run **Testing → option 10** from the AIO menu (if available on your version).
+Re-run the installer. The installer detects the display service state and fixes it. If `panel_widgets` is missing from the HelixScreen settings, choose **option 10 (Testing)** from the main menu, then **10) Patch HelixScreen Dashboard Layout** in the submenu. Take care to press `10` and not `1` — entry 1 in that submenu overwrites your stock config snapshot.
 
 If re-running the installer does not fix it, try:
 ```bash
@@ -94,4 +94,6 @@ Or run **option 9 — Health Check** from the AIO menu — the Health Check now 
 
 ## I accidentally broke my config
 
-Run the AIO and choose **Revert to Backup**. The `_FIRST_STOCK` snapshot contains your original factory config and is always preserved, even if you run the installer multiple times.
+Run the AIO and choose **Revert to Backup**. The `~/aio_config_backup/` snapshot contains your original pre-AIO config and is always preserved, even if you run the installer multiple times.
+
+Do not use **Testing → 1) Force Snapshot Capture** to "refresh" it — that overwrites the snapshot with your current, already-modified config and destroys your route back to stock.

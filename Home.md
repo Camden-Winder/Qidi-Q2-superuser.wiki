@@ -1,4 +1,4 @@
-<!-- WIKI_VERSION: Wiki-RC1.16 -->
+<!-- WIKI_VERSION: Wiki-RC1.17 -->
 
 # Qidi Q2 Superuser — Wiki
 
@@ -47,7 +47,7 @@ Everything you need to get more out of your Qidi Q2. The All-in-One Installer se
 
 ## Discord
 
-Join the community: https://discord.gg/aZGUk69Mp
+Join the community: https://discord.gg/d8vxTZa7sU
 
 ---
 

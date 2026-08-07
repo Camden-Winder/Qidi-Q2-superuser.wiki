@@ -9,7 +9,9 @@ SSH lets you run commands on your printer from your computer, over your local ne
 | Printer | User | Default password |
 |---|---|---|
 | Qidi Q2 (legacy_mks) | `mks` | `makerbase` |
-| Qidi Q2 (01.01.02+) | *(unverified — possibly `qidi` / `qiditech`)* | *(unverified)* |
+| Qidi Q2 (01.01.02+)  | `mks` | `makerbase` |
+
+On `01.01.02+` firmware the *operating-system* user that owns `/home/qidi` is `qidi`, but the **SSH login is still `mks` / `makerbase`** — `/home/mks` is a symlink to `/home/qidi`. The AIO escalates with `sudo` where it needs to write as `qidi`.
 
 ---
 
@@ -30,12 +32,12 @@ Windows 10 and 11 include SSH in the terminal. No extra software needed.
    ```sh
    ssh mks@YOUR_PRINTER_IP
    ```
-   Replace `YOUR_PRINTER_IP` with the IP you found above. Use `qidi` instead of `mks` if you're on 01.01.02+ firmware.
+   Replace `YOUR_PRINTER_IP` with the IP you found above.
 3. The first time you connect, you'll see a fingerprint warning — type `yes` and press Enter
 4. When prompted for a password, type the password from the table above
    (You won't see any characters while typing — that's normal)
 
-You're in when you see a prompt like `mks@mkspi:~$` (legacy_mks firmware) or `qidi@qidi:~$` (01.01.02+ firmware).
+You're in when you see a prompt like `mks@mkspi:~$`.
 
 ---
 
@@ -50,7 +52,6 @@ Mac and Linux both have SSH built in.
    ```sh
    ssh mks@YOUR_PRINTER_IP
    ```
-   Use `qidi` instead of `mks` on 01.01.02+ firmware.
 3. Type `yes` if asked about the fingerprint
 4. Enter the password from the table above
 

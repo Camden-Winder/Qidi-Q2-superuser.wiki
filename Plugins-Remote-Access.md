@@ -8,7 +8,7 @@ Remote access lets you monitor and control your printer from outside your home n
 
 OctoEverywhere was previously recommended here, but reliability issues and aggressive paywalling make it hard to suggest.
 
-A Tailscale-based remote access guide is in progress. Check the [Discord](https://discord.gg/aZGUk69Mp) for current status before that guide is published.
+A Tailscale-based remote access guide is in progress. Check the [Discord](https://discord.gg/d8vxTZa7sU) for current status before that guide is published.
 
 ---
 

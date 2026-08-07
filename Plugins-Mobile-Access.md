@@ -37,7 +37,7 @@ OctoApp provides mobile access to your printer from iOS or Android. It communica
          - ./data:/data
    ```
 
-3. Replace `XXX.XXX.XXX.XXX` with your printer's actual IP address. The line is uncommented in the assets file — make sure the `#` comment character is removed from the `PRINTER_IP` line, or the plugin will not connect.
+3. Replace `XXX.XXX.XXX.XXX` with your printer's actual IP address. The `PRINTER_IP` line is already uncommented in the assets file — just edit the value.
 
 4. Start the container:
    ```bash
@@ -50,7 +50,7 @@ OctoApp provides mobile access to your printer from iOS or Android. It communica
 
 ## Troubleshooting
 
-- **Plugin won't connect** → Double-check the `PRINTER_IP` value and confirm there is no `#` at the start of that line
+- **Plugin won't connect** → Double-check the `PRINTER_IP` value is your printer's real IP and not the `XXX.XXX.XXX.XXX` placeholder
 - **Timezone errors** → Update the `TZ=` value to your region (e.g. `TZ=America/Chicago`)
 
 ---

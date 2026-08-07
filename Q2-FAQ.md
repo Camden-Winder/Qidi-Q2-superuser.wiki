@@ -12,17 +12,21 @@ The Health Check runs a suite of verifiers across your Klipper config:
 - Leftover MMU artifacts — Happy Hare v3 `extras/mmu/` package or `mmu_*.py` symlinks that survive after a revert
 - Display service state — checks that the correct screen service is running after a revert
 
-It reports problems and offers to fix the most common ones automatically.
+It also reports **runtime** service health for Klipper, Moonraker, Happy Hare, HelixScreen, Mainsail, the camera stream, and the Qidi Box sensors, and flags a `HELIX_QIDI_BOX_WRITE` drop-in left in place while BunnyBox is installed (both would try to drive the Box).
+
+It takes a config backup before any repair, then reports problems and offers to fix the most common ones automatically.
 
 ---
 
 ## Where are my backups stored?
 
-The AIO creates timestamped backups in `~/mudstockbackups/` on the printer before every install and revert. The very first backup is labeled `_FIRST_STOCK` — this is what **Revert to Backup** restores from.
+The AIO captures **one** stock config snapshot at `~/aio_config_backup/`, taken once before the first install action and never overwritten afterwards. This is what **Revert to Backup** restores from — it is the only copy of your pre-AIO config. Do not delete it.
 
 ```bash
-ls ~/mudstockbackups/
+ls ~/aio_config_backup/
 ```
+
+`~/mudstockbackups/` holds AIO state and install logs (`_AIO_STATE/`, `install_YYYYMMDD_HHMMSS.log`, and marker dotfiles) — not config backups. The `_FIRST_STOCK` directory under it is only used by the `01.01.02+` compatibility tooling in the Testing submenu and will not exist on `legacy_mks` firmware.
 
 ---
 
@@ -57,11 +61,13 @@ cat ~/printer_data/config/aoi.ini
 Expected output after a BunnyBox install:
 ```ini
 [aoi]
-install_version=RC2.55
-macro_version=RC2.55
+install_version=RC3.01
+macro_version=RC3.01
 install_group=BunnyBox
-install_date=2026-06-27
+install_date=2026-08-07
 ```
+
+(shown for RC3.01 — your `install_date` will be the day you installed, and `macro_version` will change on its own if you later run option 4)
 
 This file replaces the old empty `.aio_installed` marker used in versions before RC2.52.
 
@@ -69,12 +75,12 @@ This file replaces the old empty `.aio_installed` marker used in versions before
 
 ## What does "disable unnecessary processes" do?
 
-Every install path (BunnyBox, Just Faster Printer, Just Faster Box) ends with an optional prompt: **"Would you like to disable unnecessary processes? (recommended)"**. Answering yes disables and masks background services that aren't needed for normal printing:
+Every install path (BunnyBox, Just Faster Printer, Just Faster Box) ends with an optional prompt: **"Would you like to disable unnecessary processes? (recommended)"**. Answering yes disables background services that aren't needed for normal printing (`packagekit`, `QIDILink-client` and the `pulseaudio` user units are also masked so they cannot be pulled back in by another unit):
 
 - `algo_app`, `QIDILink-client` — Qidi app / AI-detection services
-- `bluetoothd`, `pulseaudio` — Bluetooth and audio, unused on a headless printer
+- `bluetooth`, `pulseaudio` — Bluetooth and audio, unused on a headless printer
 - `lightdm` — display manager (not needed for Klipper's display stack)
-- `xl2tpd`, `strongswan`, `openvpn` — VPN services
+- `xl2tpd`, `strongswan-starter`, `openvpn` — VPN services
 - `triggerhappy` — hotkey daemon (the printer has no physical buttons for it to watch)
 - `packagekit` — background package-manager polling
 

@@ -50,7 +50,7 @@ Qidi's official unboxing videos are clear and accurate. Use them as your referen
 
 Orca Slicer is the recommended slicer for the Q2.
 
-[Download Orca Slicer](https://github.com/OrcaSlicer/OrcaSlicer/releases/tag/v2.3.2)
+[Download Orca Slicer](https://github.com/OrcaSlicer/OrcaSlicer/releases/latest) (2.3.2 or newer)
 
 Scroll to the bottom of the release page to find the installer for your operating system.
 
@@ -71,6 +71,12 @@ The IP address is what you'll use to SSH into the printer and to connect Orca Sl
 ## 4. Slicer setup
 
 When Orca Slicer prompts you for a printer IP address during setup, enter the IP you found above. This lets you send prints to your Q2 over the network.
+
+### Import the Q2 printer profiles
+
+This repo ships Orca Slicer printer profiles for every Q2 configuration — Box and Boxless, in 0.2 / 0.4 / 0.6 / 0.8 mm nozzle. If you are running BunnyBox these carry the slicer-side settings BunnyBox needs, so import the one that matches your setup rather than building a profile by hand.
+
+[Q2 Printer Presets](https://github.com/Camden-Winder/Qidi-Q2-superuser/tree/main/Q2/Printer%20Presets) · [How to import a profile in Orca](https://www.obico.io/blog/orcaslicer-comprehensive-profile-management-guide/#using-orcaslicers-built-in-exportimport-functions)
 
 ---
 

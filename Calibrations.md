@@ -11,6 +11,7 @@
 ### Requirements
 - Printer must be on, with Klipper and Moonraker running
 - Cooling fan must have a **tachometer wire** connected (RPM reporting is required)
+- Cooling fan must be configured as `[fan_generic cooling_fan]` in Klipper — the script hard-codes that object name (`FAN_NAME = "cooling_fan"`)
 - No print job active or paused — the script will abort if the printer is busy
 
 ### Steps

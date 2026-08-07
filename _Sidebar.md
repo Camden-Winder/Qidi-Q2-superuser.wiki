@@ -17,13 +17,12 @@
 ---
 
 [Plugins](Plugins)
+- [Spoolman](Plugins-Spoolman)
+- [Mobile Access](Plugins-Mobile-Access)
+- [Remote Access](Plugins-Remote-Access)
 
 [Printables](Printables)
 
 [Calibrations](Calibrations)
 
 [References](References)
-
----
-
-[History](_claude/HANDOFF)
