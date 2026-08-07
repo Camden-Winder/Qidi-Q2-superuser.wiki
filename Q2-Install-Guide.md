@@ -55,7 +55,7 @@ The installer will show a disclaimer screen, then the main menu:
 
 ```
 ============================================
-   Qidi Q2 Superuser - AIO Setup Menu (RC3.01)
+   Qidi Q2 Superuser - AIO Setup Menu (RC3.02)
 ============================================
   Just Faster: not found | BunnyBox: not found | Helixscreen: not found
   BoxWrite: off | Mainsail: not found
@@ -148,4 +148,17 @@ Both ask for confirmation first, but take care not to mis-key `1` when you meant
 **Option 5 — Revert to Backup** uninstalls everything the AIO installed and restores your config from the `~/aio_config_backup/` snapshot taken on the very first AIO run. This gets you back to factory stock, including re-enabling the stock Makerbase UI. If that snapshot is missing or empty, the revert refuses to run rather than restore a partial state.
 
 After reverting, run `FIRMWARE_RESTART` from the Klipper/Moonraker console — the AIO does not restart Klipper for you. Then check the touchscreen to confirm the stock UI comes back up cleanly. The Health Check runs automatically at the end of every revert.
+
+### On 01.01.02+ firmware, Revert to Backup is blocked
+
+As of **RC3.02**, option 5 refuses to run on the 01.01.02+ / qidi layout and prints `Blocked action: Revert to Backup`. This is deliberate: `revert_to_backup` was written for the legacy mks layout. It runs the *mutating* repair path that this firmware is otherwise protected from, and it forces the boot target to `graphical.target` — where 01.01.02+ ships as `multi-user.target`. Running it left the printer on the wrong boot target.
+
+If you are on 01.01.02+ and need to get back to your stock config, use **Testing → 2) Force Config Restore**, which restores your config from the same `~/aio_config_backup/` snapshot without touching services or the boot target. It will not undo service-level changes, so if you installed HelixScreen you will also need to re-enable the stock display stack by hand:
+
+```bash
+sudo systemctl unmask qidi-client
+sudo systemctl enable --now qidi-client
+```
+
+A layout-aware revert for this firmware is a known gap and is tracked in the repo's `HANDOFF.md`.
 

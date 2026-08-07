@@ -61,13 +61,13 @@ cat ~/printer_data/config/aoi.ini
 Expected output after a BunnyBox install:
 ```ini
 [aoi]
-install_version=RC3.01
-macro_version=RC3.01
+install_version=RC3.02
+macro_version=RC3.02
 install_group=BunnyBox
 install_date=2026-08-07
 ```
 
-(shown for RC3.01 — your `install_date` will be the day you installed, and `macro_version` will change on its own if you later run option 4)
+(shown for RC3.02 — your `install_date` will be the day you installed, and `macro_version` will change on its own if you later run option 4)
 
 This file replaces the old empty `.aio_installed` marker used in versions before RC2.52.
 
@@ -79,12 +79,15 @@ Every install path (BunnyBox, Just Faster Printer, Just Faster Box) ends with an
 
 - `algo_app`, `QIDILink-client` — Qidi app / AI-detection services
 - `bluetooth`, `pulseaudio` — Bluetooth and audio, unused on a headless printer
-- `lightdm` — display manager (not needed for Klipper's display stack)
 - `xl2tpd`, `strongswan-starter`, `openvpn` — VPN services
 - `triggerhappy` — hotkey daemon (the printer has no physical buttons for it to watch)
 - `packagekit` — background package-manager polling
 
 It does **not** touch `QD_Q2` (touchscreen) or `polkitd` (required by Moonraker) — both stay running.
+
+**`lightdm` is left alone on the Just Faster paths.** It is the stock display manager, so disabling it blanks the stock touchscreen. As of **RC3.02** the prompt keeps it running on Just Faster Printer and Just Faster Box, and you will see a line saying so. The BunnyBox / HelixScreen path still disables it, because HelixScreen replaces the stock display entirely.
+
+> **On RC3.01 and earlier**, answering yes on a Just Faster install *did* disable `lightdm` and your stock screen would go dark and stay dark after a reboot. If that happened to you, it is recoverable without a full revert — SSH in and run `sudo systemctl enable --now lightdm`.
 
 On **01.01.02+ firmware**, answering yes also applies a fix for animated loading-spinner GIFs in the stock touchscreen UI, which otherwise decode continuously in the background and use 50%+ of a CPU core even when idle. This only affects the spinner animation. See [Making qidiclient suck less](https://github.com/thelegendtubaguy/QidiMax4CommunityWiki/blob/main/docs/mods/making_qidiclient_suck_less.md) for the technical writeup.
 
